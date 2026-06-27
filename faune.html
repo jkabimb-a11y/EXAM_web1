@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faune & Flore - Tourisme RDC</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="flag-blue">●</span>
+                <span class="flag-yellow">●</span>
+                <span class="flag-red">●</span>
+                <span class="logo-text">RDC Tourisme</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="faune.html" class="active">Faune & Flore</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background-image: url('https://kimi-web-img.moonshot.cn/img/www.rainforesttrust.org/3444c07f16368b82cf1779702300e97978a80eac.jpg');">
+        <div class="page-header-content">
+            <h1>Faune & Flore</h1>
+            <p>Un trésor de biodiversité mondiale</p>
+        </div>
+    </header>
+
+    <section class="biodiversity-section">
+        <div class="container">
+            <div class="intro-header">
+                <span class="section-tag">Biodiversité</span>
+                <h2>La RDC : 2ème poumon vert de la planète</h2>
+                <div class="divider">
+                    <span class="line blue"></span>
+                    <span class="star yellow">★</span>
+                    <span class="line red"></span>
+                </div>
+            </div>
+
+            <div class="species-tabs">
+                <button class="tab-btn active" onclick="showTab('faune')">Faune</button>
+                <button class="tab-btn" onclick="showTab('flore')">Flore</button>
+                <button class="tab-btn" onclick="showTab('menaces')">Conservation</button>
+            </div>
+
+            <div id="faune" class="tab-content active">
+                <div class="species-grid">
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/www.rainforesttrust.org/3444c07f16368b82cf1779702300e97978a80eac.jpg" alt="Gorille">
+                        </div>
+                        <div class="species-info">
+                            <h3>Gorille des Montagnes</h3>
+                            <span class="status endangered">🚨 En danger critique</span>
+                            <p>Plus de la moitié de la population mondiale vit dans les Virunga. Ces primates majestueux partagent 98% de notre ADN.</p>
+                            <div class="species-stats">
+                                <span>📍 Virunga & Kahuzi-Biéga</span>
+                                <span>👥 ~1,000 individus</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/dynamic-media-cdn.tripadvisor.com/3ec1fde148cdf5212070f36b414da79d4d9e7f42.jpg" alt="Bonobo">
+                        </div>
+                        <div class="species-info">
+                            <h3>Bonobo</h3>
+                            <span class="status endangered">🚨 En danger</span>
+                            <p>Endémique de la RDC, le bonobo est notre cousin le plus proche. Pacifique et matriarcal, il vit uniquement au sud du fleuve Congo.</p>
+                            <div class="species-stats">
+                                <span>📍 Forêt du Bassin du Congo</span>
+                                <span>👥 ~15,000-20,000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/bambooecotours.com/257bf9fed2ad1817b8267abc11a344273452dcd7.jpg" alt="Paysage">
+                        </div>
+                        <div class="species-info">
+                            <h3>Okapi</h3>
+                            <span class="status endangered">🚨 En danger</span>
+                            <p>Surnommé "girafe de forêt", l'okapi est endémique de la forêt d'Ituri. Ses rayures zébrées le camouflent parfaitement.</p>
+                            <div class="species-stats">
+                                <span>📍 Forêt d'Ituri</span>
+                                <span>👥 ~10,000-20,000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/virungaparkcongo.com/ced327f962e1d337804d3997225ddfae549f19cc.jpg" alt="Virunga">
+                        </div>
+                        <div class="species-info">
+                            <h3>Éléphant de Forêt</h3>
+                            <span class="status vulnerable">⚠️ Vulnérable</span>
+                            <p>Plus petit que son cousin de savane, l'éléphant de forêt vit dans les forêts tropicales du Bassin du Congo.</p>
+                            <div class="species-stats">
+                                <span>📍 Forêt du Bassin du Congo</span>
+                                <span>👥 Population en déclin</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/media.gettyimages.com/51d5c4cc0e42affacbaaa33b371d235bcbf29ff7.jpg" alt="Forest">
+                        </div>
+                        <div class="species-info">
+                            <h3>Hippopotame Nain</h3>
+                            <span class="status vulnerable">⚠️ Vulnérable</span>
+                            <p>Plus petit hippopotame du monde, endémique des forêts et marécages du Liberia à la RDC.</p>
+                            <div class="species-stats">
+                                <span>📍 Marécages du Congo</span>
+                                <span>👥 ~3,000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/virungaparkcongo.com/c5975f1ce53f11f5fde7bdbc74583242d41cc6a8.jpg" alt="Goma">
+                        </div>
+                        <div class="species-info">
+                            <h3>Lion des Arbres</h3>
+                            <span class="status vulnerable">⚠️ Vulnérable</span>
+                            <p>Unique au monde, les lions du parc des Virunga grimpent dans les arbres du lac Édouard pour échapper à la chaleur.</p>
+                            <div class="species-stats">
+                                <span>📍 Parc des Virunga</span>
+                                <span>👥 ~200-250</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="flore" class="tab-content">
+                <div class="species-grid">
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/www.kanaga-at.com/4622326ccf6e349cdf584243fe700c14f3104833.jpg" alt="Forest">
+                        </div>
+                        <div class="species-info">
+                            <h3>Forêt Tropicale du Bassin du Congo</h3>
+                            <span class="status stable">🌿 Stable</span>
+                            <p>2,3 millions de km² de forêt primaire, abritant 10 000 espèces de plantes dont 30% endémiques.</p>
+                        </div>
+                    </div>
+                    <div class="species-card">
+                        <div class="species-img">
+                            <img src="https://kimi-web-img.moonshot.cn/img/virungaparkcongo.com/ced327f962e1d337804d3997225ddfae549f19cc.jpg" alt="Volcano">
+                        </div>
+                        <div class="species-info">
+                            <h3>Volcan Nyiragongo</h3>
+                            <span class="status active">🌋 Actif</span>
+                            <p>Lac de lave permanent le plus grand au monde (250m de diamètre). Une mer de feu visible depuis l'espace.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="menaces" class="tab-content">
+                <div class="conservation-info">
+                    <h3>🛡️ Nos efforts de conservation</h3>
+                    <div class="conservation-grid">
+                        <div class="conservation-card">
+                            <div class="conservation-icon">🦍</div>
+                            <h4>Ranger des Virunga</h4>
+                            <p>Plus de 700 rangers protègent le parc. Malheureusement, plus de 200 ont perdu la vie depuis 1996.</p>
+                        </div>
+                        <div class="conservation-card">
+                            <div class="conservation-icon">🌳</div>
+                            <h4>Reforestation</h4>
+                            <p>Programmes de plantation d'arbres natifs et de corridors écologiques pour la faune.</p>
+                        </div>
+                        <div class="conservation-card">
+                            <div class="conservation-icon">👨‍👩‍👧‍👦</div>
+                            <h4>Communautés Locales</h4>
+                            <p>Intégration des communautés dans la conservation via l'écotourisme et l'agriculture durable.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-wave">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" fill="#007FFF"></path>
+                    <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" fill="#FFD700"></path>
+                    <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" fill="#DC143C"></path>
+                </svg>
+            </div>
+        </div>
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <span class="flag-blue">●</span>
+                            <span class="flag-yellow">●</span>
+                            <span class="flag-red">●</span>
+                            <span class="logo-text">RDC Tourisme</span>
+                        </div>
+                        <p>Découvrez la beauté authentique de l'Afrique centrale.</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="destinations.html">Destinations</a></li>
+                            <li><a href="faune.html">Faune & Flore</a></li>
+                            <li><a href="culture.html">Culture</a></li>
+                            <li><a href="galerie.html">Galerie</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 Tourisme RDC</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
